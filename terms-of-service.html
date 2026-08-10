@@ -1,5 +1,13 @@
 <!DOCTYPE html>
-<html lang="id">
+<!-- Halaman ini memuat dua bahasa berurutan: Inggris dulu, lalu Indonesia.
+     lang di <html> mengikuti bahasa yang PERTAMA dibaca pengunjung (Inggris);
+     seksi Indonesia diberi lang="id" sendiri. Sebelumnya seluruh halaman
+     mengaku "id" padahal diawali Inggris.
+
+     Berbeda dengan index.html yang memakai pengalih bahasa, dokumen hukum
+     sengaja menampilkan KEDUA bahasa sekaligus: tidak ada yang tersembunyi,
+     bisa dibaca utuh tanpa JavaScript, dan mudah diaudit dalam satu muatan. -->
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -67,6 +75,8 @@
 
 <hr>
 
+<div lang="id">
+
 <h1>Syarat Layanan — OBD Car Scanner Pro</h1>
 <p class="muted">Pengembang: Aan Studio · Terakhir diperbarui: Juli 2026</p>
 
@@ -117,6 +127,8 @@ berarti Anda menerima syarat baru.</p>
 
 <h2>7. Kontak</h2>
 <p>Pertanyaan: <a href="mailto:aanstudio.dev@gmail.com">aanstudio.dev@gmail.com</a></p>
+
+</div>
 
 </body>
 </html>

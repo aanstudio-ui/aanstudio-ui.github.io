@@ -1,5 +1,15 @@
 <!DOCTYPE html>
-<html lang="id">
+<!-- Halaman ini memuat dua bahasa berurutan: Inggris dulu, lalu Indonesia.
+     lang di <html> mengikuti bahasa yang PERTAMA dibaca pengunjung (Inggris);
+     seksi Indonesia diberi lang="id" sendiri. Sebelumnya seluruh halaman
+     mengaku "id" padahal diawali Inggris, sehingga Chrome menawarkan
+     terjemahan untuk teks yang sudah sesuai bahasa pembaca dan pembaca layar
+     melafalkan Inggris dengan fonem Indonesia.
+
+     Berbeda dengan index.html yang memakai pengalih bahasa, dokumen hukum
+     sengaja menampilkan KEDUA bahasa sekaligus: tidak ada yang tersembunyi,
+     bisa dibaca utuh tanpa JavaScript, dan mudah diaudit dalam satu muatan. -->
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,7 +27,7 @@
 <body>
 
 <h1>Privacy Policy — OBD Car Scanner Pro</h1>
-<p class="muted">Developer: Aan Studio · Last updated: July 2026</p>
+<p class="muted">Developer: Aan Studio · Last updated: August 2026</p>
 
 <h2>1. Vehicle Data</h2>
 <ul>
@@ -66,10 +76,9 @@
 
 <h2>5. Advertising &amp; Third-Party Services</h2>
 <ul>
-  <li>The free version displays ads served by <strong>Google AdMob</strong>.</li>
-  <li>AdMob may use your device's advertising ID to show relevant ads. See
-      <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and
-      <a href="https://support.google.com/admob/answer/6128543">how Google uses data in AdMob</a>.</li>
+  <li>The free version may display ads served by <strong>AppLovin MAX</strong>.</li>
+  <li>AppLovin may use your device's advertising ID to show relevant ads. See
+      <a href="https://www.applovin.com/privacy/">AppLovin's Privacy Policy</a>.</li>
   <li>Purchasing the Pro upgrade permanently removes all ads.</li>
   <li>We use <strong>Firebase</strong> (Google) to deliver optional push notifications, to check for
       required app updates, to receive crash reports (Crashlytics), and — unless you switch it off in
@@ -84,8 +93,10 @@
 
 <hr>
 
+<div lang="id">
+
 <h1>Kebijakan Privasi — OBD Car Scanner Pro</h1>
-<p class="muted">Pengembang: Aan Studio · Terakhir diperbarui: Juli 2026</p>
+<p class="muted">Pengembang: Aan Studio · Terakhir diperbarui: Agustus 2026</p>
 
 <h2>1. Data Kendaraan</h2>
 <ul>
@@ -133,9 +144,9 @@
 
 <h2>5. Iklan &amp; Layanan Pihak Ketiga</h2>
 <ul>
-  <li>Versi gratis menampilkan iklan dari <strong>Google AdMob</strong>.</li>
-  <li>AdMob dapat menggunakan ID iklan perangkat untuk menampilkan iklan yang relevan. Lihat
-      <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</li>
+  <li>Versi gratis dapat menampilkan iklan dari <strong>AppLovin MAX</strong>.</li>
+  <li>AppLovin dapat menggunakan ID iklan perangkat untuk menampilkan iklan yang relevan. Lihat
+      <a href="https://www.applovin.com/privacy/">Kebijakan Privasi AppLovin</a>.</li>
   <li>Pembelian upgrade Pro menghapus semua iklan secara permanen.</li>
   <li>Kami memakai <strong>Firebase</strong> (Google) untuk mengirim notifikasi opsional, memeriksa
       pembaruan aplikasi yang diperlukan, menerima laporan crash (Crashlytics), dan — kecuali Anda
@@ -148,6 +159,8 @@
 
 <h2>6. Kontak</h2>
 <p>Pertanyaan tentang kebijakan ini: <a href="mailto:aanstudio.dev@gmail.com">aanstudio.dev@gmail.com</a></p>
+
+</div>
 
 </body>
 </html>

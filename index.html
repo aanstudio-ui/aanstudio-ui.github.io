@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OBD Car Scanner Pro — Aan Studio</title>
-<meta name="description" content="Diagnostik kendaraan & data langsung lewat adapter ELM327 Bluetooth atau Wi-Fi. 879 arti kode kerusakan, kesiapan uji emisi, konsumsi bahan bakar. Semua data tetap di perangkat.">
+<meta name="description" content="Vehicle diagnostics and live data over a Bluetooth or Wi-Fi ELM327 adapter. 879 trouble code meanings, emissions readiness, fuel economy. All data stays on your device.">
 <style>
   :root { color-scheme: light dark; }
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -21,45 +21,103 @@
   .links { margin-top: 2.5rem; font-size: .9rem; }
   .links a { margin: 0 10px; }
   footer { margin-top: 3rem; font-size: .85rem; opacity: .6; }
+
+  /* Pengalih bahasa. Tanpa JavaScript, blok Inggris tetap tampil (atribut
+     hidden hanya dipasang pada blok Indonesia), jadi halaman tidak pernah
+     kosong walau skripnya gagal dimuat. */
+  .lang-switch { margin-bottom: 1.6rem; font-size: .85rem; }
+  .lang-switch button { font: inherit; cursor: pointer; padding: 4px 12px;
+         border: 1px solid currentColor; border-radius: 999px; background: none;
+         color: inherit; opacity: .55; margin: 0 3px; }
+  .lang-switch button[aria-pressed="true"] { opacity: 1; font-weight: 600; }
 </style>
 </head>
 <body>
 
 <h1>🚗 OBD Car Scanner Pro</h1>
-<p class="tagline">Diagnostik kendaraan &amp; data langsung — adapter ELM327 Bluetooth &amp; Wi-Fi<br>
-Vehicle diagnostics &amp; live data — Bluetooth &amp; Wi-Fi ELM327 adapters</p>
 
-<h2>Gratis / Free</h2>
-<ul class="features">
-  <li>📊 Data langsung 19 parameter — ketuk untuk min/rata-rata/maks + grafik &amp; penjelasan</li>
-  <li>🔍 Baca &amp; hapus kode kerusakan, <strong>879 arti kode</strong> tersimpan di dalam app (tanpa internet)</li>
-  <li>💡 Status lampu Check Engine (MIL) &amp; jumlah kode tersimpan</li>
-  <li>🔒 Kode permanen (mode 0A) ditampilkan terpisah — yang tidak bisa dihapus app mana pun</li>
-  <li>⛽ Konsumsi bahan bakar: jarak, liter, biaya, rata-rata perjalanan</li>
-  <li>🔑 Cek immobilizer (baca-saja) &amp; Terminal OBD</li>
-</ul>
+<div class="lang-switch">
+  <button type="button" data-set="en" aria-pressed="true">English</button>
+  <button type="button" data-set="id" aria-pressed="false">Bahasa Indonesia</button>
+</div>
 
-<h2>Pro (sekali bayar / one-time)</h2>
-<ul class="features">
-  <li>✅ Monitor Kesiapan I/M untuk uji emisi — termasuk status “tidak didukung”</li>
-  <li>❄️ Freeze Frame &amp; hasil uji Mode 06</li>
-  <li>🔋 Cek aki &amp; pengisian · 🆔 VIN, Calibration ID, CVN, protokol dari ECU</li>
-  <li>📈 Rekam sesi, riwayat &amp; grafik · 📄 Laporan diagnosa PDF</li>
-  <li>🎛️ Dashboard kustom, PID kustom, alarm parameter, mode HUD, tes akselerasi</li>
-  <li>🚫 Tanpa iklan</li>
-</ul>
+<!-- ===================== ENGLISH ===================== -->
+<div data-lang="en">
 
-<p>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=com.aanstudio.obdcarscannerpro">
-    Unduh di Google Play
-  </a>
-</p>
+  <p class="tagline">Vehicle diagnostics &amp; live data — Bluetooth &amp; Wi-Fi ELM327 adapters</p>
 
-<p class="note">
-  Semua data tetap di perangkat Anda — aplikasi ini tidak punya server.
-  Butuh adapter OBD-II ELM327 (Bluetooth atau Wi-Fi) dan kendaraan yang mendukung OBD-II.
-  Hasil diagnostik bersifat referensi; verifikasi masalah penting dengan mekanik.
-</p>
+  <h2>Free</h2>
+  <ul class="features">
+    <li>📊 19 live parameters — tap any one for min/avg/max plus a graph and a plain-language explanation</li>
+    <li>🔍 Read &amp; clear trouble codes, with <strong>879 code meanings</strong> stored inside the app (no internet needed)</li>
+    <li>💡 Check Engine light (MIL) status &amp; number of stored codes</li>
+    <li>🔒 Permanent codes (mode 0A) shown separately — the ones no app can clear</li>
+    <li>⛽ Fuel economy: distance, litres, cost, trip averages</li>
+    <li>🔑 Immobilizer check (read-only) &amp; OBD terminal</li>
+  </ul>
+
+  <h2>Pro (one-time purchase)</h2>
+  <ul class="features">
+    <li>✅ I/M readiness monitors for emissions testing — including “not supported” status</li>
+    <li>❄️ Freeze frame &amp; Mode 06 test results</li>
+    <li>🔋 Battery &amp; charging check · 🆔 VIN, Calibration ID, CVN and protocol from the ECU</li>
+    <li>📈 Session recording, history &amp; graphs · 📄 PDF diagnostic report</li>
+    <li>🎛️ Custom dashboard, custom PIDs, parameter alerts, HUD mode, acceleration test</li>
+    <li>🚫 No ads</li>
+  </ul>
+
+  <p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.aanstudio.obdcarscannerpro">
+      Get it on Google Play
+    </a>
+  </p>
+
+  <p class="note">
+    All data stays on your device — this app has no server.
+    Requires an ELM327 OBD-II adapter (Bluetooth or Wi-Fi) and an OBD-II compliant vehicle.
+    Diagnostic results are for reference; have important issues verified by a mechanic.
+  </p>
+
+</div>
+
+<!-- ===================== BAHASA INDONESIA ===================== -->
+<div data-lang="id" hidden>
+
+  <p class="tagline">Diagnostik kendaraan &amp; data langsung — adapter ELM327 Bluetooth &amp; Wi-Fi</p>
+
+  <h2>Gratis</h2>
+  <ul class="features">
+    <li>📊 Data langsung 19 parameter — ketuk untuk min/rata-rata/maks + grafik &amp; penjelasan</li>
+    <li>🔍 Baca &amp; hapus kode kerusakan, <strong>879 arti kode</strong> tersimpan di dalam app (tanpa internet)</li>
+    <li>💡 Status lampu Check Engine (MIL) &amp; jumlah kode tersimpan</li>
+    <li>🔒 Kode permanen (mode 0A) ditampilkan terpisah — yang tidak bisa dihapus app mana pun</li>
+    <li>⛽ Konsumsi bahan bakar: jarak, liter, biaya, rata-rata perjalanan</li>
+    <li>🔑 Cek immobilizer (baca-saja) &amp; Terminal OBD</li>
+  </ul>
+
+  <h2>Pro (sekali bayar)</h2>
+  <ul class="features">
+    <li>✅ Monitor Kesiapan I/M untuk uji emisi — termasuk status “tidak didukung”</li>
+    <li>❄️ Freeze Frame &amp; hasil uji Mode 06</li>
+    <li>🔋 Cek aki &amp; pengisian · 🆔 VIN, Calibration ID, CVN, protokol dari ECU</li>
+    <li>📈 Rekam sesi, riwayat &amp; grafik · 📄 Laporan diagnosa PDF</li>
+    <li>🎛️ Dashboard kustom, PID kustom, alarm parameter, mode HUD, tes akselerasi</li>
+    <li>🚫 Tanpa iklan</li>
+  </ul>
+
+  <p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.aanstudio.obdcarscannerpro">
+      Unduh di Google Play
+    </a>
+  </p>
+
+  <p class="note">
+    Semua data tetap di perangkat Anda — aplikasi ini tidak punya server.
+    Butuh adapter OBD-II ELM327 (Bluetooth atau Wi-Fi) dan kendaraan yang mendukung OBD-II.
+    Hasil diagnostik bersifat referensi; verifikasi masalah penting dengan mekanik.
+  </p>
+
+</div>
 
 <div class="links">
   <a href="privacy-policy.html">Privacy Policy</a> ·
@@ -68,6 +126,39 @@ Vehicle diagnostics &amp; live data — Bluetooth &amp; Wi-Fi ELM327 adapters</p
 </div>
 
 <footer>© 2026 Aan Studio. All rights reserved.</footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.lang-switch button');
+  var blocks = document.querySelectorAll('[data-lang]');
+
+  function apply(lang) {
+    document.documentElement.lang = lang;
+    for (var i = 0; i < blocks.length; i++) {
+      blocks[i].hidden = blocks[i].getAttribute('data-lang') !== lang;
+    }
+    for (var j = 0; j < buttons.length; j++) {
+      buttons[j].setAttribute('aria-pressed',
+        buttons[j].getAttribute('data-set') === lang ? 'true' : 'false');
+    }
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+
+  // Pilihan pengguna menang atas bahasa browser; kalau belum pernah memilih,
+  // browser berbahasa Indonesia langsung mendapat versi Indonesia.
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var browser = (navigator.language || 'en').toLowerCase();
+  var initial = saved || (browser.indexOf('id') === 0 || browser.indexOf('in') === 0 ? 'id' : 'en');
+
+  for (var k = 0; k < buttons.length; k++) {
+    buttons[k].addEventListener('click', function () {
+      apply(this.getAttribute('data-set'));
+    });
+  }
+  apply(initial);
+})();
+</script>
 
 </body>
 </html>
